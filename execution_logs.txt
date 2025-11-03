@@ -1,0 +1,30 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20251103153146
+Username: LAPTOP-IQKDSI44\ranji
+RunAs User: LAPTOP-IQKDSI44\ranji
+Configuration Name: 
+Machine: LAPTOP-IQKDSI44 (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 18112
+PSVersion: 5.1.26100.6899
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.6899
+BuildVersion: 10.0.26100.6899
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\execution_logs.txt
+PS C:\Users\ranji\devOps-task3> terraform plan -out=tfplan
+
+PS C:\Users\ranji\devOps-task3> terraform apply "tfplan"
+
+PS C:\Users\ranji\devOps-task3> docker ps
+
+PS C:\Users\ranji\devOps-task3> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20251103153219
+**********************
